@@ -1,0 +1,121 @@
+{
+  "resourceType": "Observation",
+  "id": "jeramy-vitals-qld",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Observation"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "system": "http://qld-gp-surgery.com.au/observation-id",
+      "value": "QLD-OBS-VIT-20250828-001"
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "8480-6",
+        "display": "Systolic blood pressure"
+      }
+    ],
+    "text": "Blood Pressure Assessment - Queensland GP"
+  },
+  "subject": {
+    "reference": "Patient/jeramy-banks-qld",
+    "display": "Jeramy Ezra Banks"
+  },
+  "encounter": {
+    "reference": "Encounter/jeramy-appointment-qld",
+    "display": "Interstate consultation"
+  },
+  "effectiveDateTime": "2025-08-28T09:15:00+10:00",
+  "issued": "2025-08-28T09:15:00+10:00",
+  "performer": [
+    {
+      "reference": "Practitioner/dr-chen-qld",
+      "display": "Dr. Michael Chen"
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 160,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      },
+      "interpretation": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+              "code": "H",
+              "display": "High"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 92,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      },
+      "interpretation": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+              "code": "H",
+              "display": "High"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "referenceRange": [
+    {
+      "text": "Normal blood pressure: Systolic <120 mmHg, Diastolic <80 mmHg"
+    }
+  ],
+  "note": [
+    {
+      "time": "2025-08-28T09:15:00+10:00",
+      "text": "Blood pressure remains elevated at 160/92 mmHg. Patient reports compliance with Amlodipine. Consistent with history from WA GP showing hypertension. Patient feeling unwell may be related to travel stress and elevated BP."
+    }
+  ]
+}

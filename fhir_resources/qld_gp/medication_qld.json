@@ -1,0 +1,75 @@
+{
+  "resourceType": "Medication",
+  "id": "irbesartan-150mg-qld",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Medication"]
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "system": "http://snomed.info/sct",
+      "value": "386872004"
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "386872004",
+        "display": "Irbesartan 150 mg oral tablet"
+      },
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "C09CA04",
+        "display": "irbesartan"
+      }
+    ],
+    "text": "Irbesartan 150mg tablet"
+  },
+  "status": "active",
+  "manufacturer": {
+    "display": "Generic Pharmaceuticals"
+  },
+  "form": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "385055001",
+        "display": "Tablet dose form"
+      }
+    ],
+    "text": "Tablet"
+  },
+  "ingredient": [
+    {
+      "itemCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "386872009",
+            "display": "Irbesartan"
+          }
+        ],
+        "text": "Irbesartan"
+      },
+      "strength": {
+        "numerator": {
+          "value": 150,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+        },
+        "denominator": {
+          "value": 1,
+          "unit": "tablet",
+          "system": "http://snomed.info/sct",
+          "code": "428673006"
+        }
+      }
+    }
+  ],
+  "batch": {
+    "lotNumber": "IRB2025-08-002",
+    "expirationDate": "2027-08-01"
+  }
+}

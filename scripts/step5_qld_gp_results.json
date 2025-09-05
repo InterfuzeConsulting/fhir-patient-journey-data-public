@@ -1,0 +1,867 @@
+[
+  {
+    "step": "5.1",
+    "stage": "\ud83d\udcc5 Clinical Encounter",
+    "resource_type": "Encounter",
+    "filename": "encounter_appointment.json",
+    "resource_id": "jeramy-appointment-qld",
+    "description": "Interstate consultation with Dr. Michael Chen",
+    "response": {
+      "resourceType": "Encounter",
+      "id": "1dfa2088-dbb0-40f2-a5a8-504b6bdac715",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:45:23.419+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Encounter"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "usual",
+          "system": "http://qld-gp-surgery.com.au/encounter-id",
+          "value": "QLD-ENC-APP-20250828-001"
+        }
+      ],
+      "status": "finished",
+      "statusHistory": [
+        {
+          "status": "planned",
+          "period": {
+            "start": "2025-08-27T16:00:00+10:00",
+            "end": "2025-08-28T09:00:00+10:00"
+          }
+        },
+        {
+          "status": "arrived",
+          "period": {
+            "start": "2025-08-28T08:55:00+10:00",
+            "end": "2025-08-28T09:00:00+10:00"
+          }
+        },
+        {
+          "status": "in-progress",
+          "period": {
+            "start": "2025-08-28T09:00:00+10:00",
+            "end": "2025-08-28T09:45:00+10:00"
+          }
+        },
+        {
+          "status": "finished",
+          "period": {
+            "start": "2025-08-28T09:45:00+10:00"
+          }
+        }
+      ],
+      "class": {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+        "code": "AMB",
+        "display": "ambulatory"
+      },
+      "type": [
+        {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "308335008",
+              "display": "Patient encounter procedure"
+            }
+          ],
+          "text": "Interstate patient consultation"
+        }
+      ],
+      "serviceType": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "408443003",
+            "display": "General medical practice"
+          }
+        ]
+      },
+      "priority": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v3-ActPriority",
+            "code": "R",
+            "display": "routine"
+          }
+        ]
+      },
+      "subject": {
+        "reference": "Patient/jeramy-banks-qld",
+        "display": "Jeramy Ezra Banks"
+      },
+      "participant": [
+        {
+          "type": [
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
+                  "code": "PPRF",
+                  "display": "primary performer"
+                }
+              ]
+            }
+          ],
+          "individual": {
+            "reference": "Practitioner/dr-chen-qld",
+            "display": "Dr. Michael Chen"
+          }
+        }
+      ],
+      "appointment": [
+        {
+          "reference": "Appointment/jeramy-appointment-qld-20250828"
+        }
+      ],
+      "period": {
+        "start": "2025-08-28T09:00:00+10:00",
+        "end": "2025-08-28T09:45:00+10:00"
+      },
+      "length": {
+        "value": 45,
+        "unit": "min",
+        "system": "http://unitsofmeasure.org",
+        "code": "min"
+      },
+      "reasonCode": [
+        {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "162673000",
+              "display": "General examination of patient"
+            }
+          ],
+          "text": "Interstate patient feeling unwell, requesting medical assessment"
+        }
+      ],
+      "diagnosis": [
+        {
+          "condition": {
+            "reference": "Condition/jeramy-hypertension-qld",
+            "display": "Essential hypertension"
+          },
+          "use": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/diagnosis-role",
+                "code": "AD",
+                "display": "Admission diagnosis"
+              }
+            ]
+          },
+          "rank": 1
+        }
+      ],
+      "serviceProvider": {
+        "reference": "Organization/qld-gp-surgery",
+        "display": "Brisbane Family Health Centre"
+      }
+    },
+    "status": "success"
+  },
+  {
+    "step": "5.2",
+    "stage": "\ud83d\udd0d Clinical Assessment",
+    "resource_type": "Observation",
+    "filename": "observation_vitals_qld.json",
+    "resource_id": "jeramy-vitals-qld",
+    "description": "Blood pressure assessment (160/92 mmHg)",
+    "response": {
+      "resourceType": "Observation",
+      "id": "c1f13488-f028-4675-9e59-85a14d3c3854",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:45:24.091+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Observation"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "usual",
+          "system": "http://qld-gp-surgery.com.au/observation-id",
+          "value": "QLD-OBS-VIT-20250828-001"
+        }
+      ],
+      "status": "final",
+      "category": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+              "code": "vital-signs",
+              "display": "Vital Signs"
+            }
+          ]
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          }
+        ],
+        "text": "Blood Pressure Assessment - Queensland GP"
+      },
+      "subject": {
+        "reference": "Patient/jeramy-banks-qld",
+        "display": "Jeramy Ezra Banks"
+      },
+      "encounter": {
+        "reference": "Encounter/jeramy-appointment-qld",
+        "display": "Interstate consultation"
+      },
+      "effectiveDateTime": "2025-08-28T09:15:00+10:00",
+      "issued": "2025-08-28T09:15:00+10:00",
+      "performer": [
+        {
+          "reference": "Practitioner/dr-chen-qld",
+          "display": "Dr. Michael Chen"
+        }
+      ],
+      "note": [
+        {
+          "time": "2025-08-28T09:15:00+10:00",
+          "text": "Blood pressure remains elevated at 160/92 mmHg. Patient reports compliance with Amlodipine. Consistent with history from WA GP showing hypertension. Patient feeling unwell may be related to travel stress and elevated BP."
+        }
+      ],
+      "referenceRange": [
+        {
+          "text": "Normal blood pressure: Systolic <120 mmHg, Diastolic <80 mmHg"
+        }
+      ],
+      "component": [
+        {
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "8480-6",
+                "display": "Systolic blood pressure"
+              }
+            ]
+          },
+          "valueQuantity": {
+            "value": 160,
+            "unit": "mmHg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mm[Hg]"
+          },
+          "interpretation": [
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                  "code": "H",
+                  "display": "High"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "8462-4",
+                "display": "Diastolic blood pressure"
+              }
+            ]
+          },
+          "valueQuantity": {
+            "value": 92,
+            "unit": "mmHg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mm[Hg]"
+          },
+          "interpretation": [
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                  "code": "H",
+                  "display": "High"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "step": "5.3",
+    "stage": "\ud83e\ude7a Clinical Diagnosis",
+    "resource_type": "Condition",
+    "filename": "condition_hypertension_qld.json",
+    "resource_id": "jeramy-hypertension-qld",
+    "description": "Confirmed hypertension based on QLD GP assessment",
+    "response": {
+      "resourceType": "Condition",
+      "id": "ab345ece-85f5-411d-861a-5bcf3502af66",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:45:24.778+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Condition"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "usual",
+          "system": "http://qld-gp-surgery.com.au/condition-id",
+          "value": "QLD-COND-HTN-20250828-001"
+        }
+      ],
+      "clinicalStatus": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+            "code": "active",
+            "display": "Active"
+          }
+        ]
+      },
+      "verificationStatus": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+            "code": "confirmed",
+            "display": "Confirmed"
+          }
+        ]
+      },
+      "category": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+              "code": "encounter-diagnosis",
+              "display": "Encounter Diagnosis"
+            }
+          ]
+        }
+      ],
+      "severity": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "24484000",
+            "display": "Severe"
+          }
+        ]
+      },
+      "code": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "59621000",
+            "display": "Essential hypertension"
+          },
+          {
+            "system": "http://hl7.org/fhir/sid/icd-10",
+            "code": "I10",
+            "display": "Essential (primary) hypertension"
+          }
+        ],
+        "text": "High blood pressure (hypertension) - confirmed by Queensland GP"
+      },
+      "subject": {
+        "reference": "Patient/jeramy-banks-qld",
+        "display": "Jeramy Ezra Banks"
+      },
+      "encounter": {
+        "reference": "Encounter/jeramy-appointment-qld",
+        "display": "Interstate consultation"
+      },
+      "onsetDateTime": "2023-05-15",
+      "recordedDate": "2025-08-28T09:20:00+10:00",
+      "recorder": {
+        "reference": "Practitioner/dr-chen-qld",
+        "display": "Dr. Michael Chen"
+      },
+      "asserter": {
+        "reference": "Practitioner/dr-chen-qld",
+        "display": "Dr. Michael Chen"
+      },
+      "evidence": [
+        {
+          "code": [
+            {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "271649006",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            }
+          ],
+          "detail": [
+            {
+              "reference": "Observation/jeramy-vitals-qld",
+              "display": "Blood pressure reading 160/92 mmHg"
+            },
+            {
+              "reference": "Observation/jeramy-vitals-received",
+              "display": "Previous WA GP reading 165/95 mmHg"
+            }
+          ]
+        }
+      ],
+      "note": [
+        {
+          "time": "2025-08-28T09:20:00+10:00",
+          "text": "Patient confirmed to have ongoing hypertension as documented by WA GP. Current BP 160/92 mmHg shows slight improvement from 165/95 mmHg but still elevated. Patient reports taking Amlodipine 10mg daily as prescribed. Considering additional medication or dosage adjustment."
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "step": "5.4",
+    "stage": "\ud83d\udce4 Return Communication",
+    "resource_type": "Medication",
+    "filename": "medication_qld.json",
+    "resource_id": "irbesartan-150mg-qld",
+    "description": "Summary for WA GP with treatment details",
+    "response": {
+      "resourceType": "Medication",
+      "id": "f8fad3f0-78f4-40d7-b63a-20bfd3ecafb1",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:45:25.45+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Medication"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "official",
+          "system": "http://snomed.info/sct",
+          "value": "386872004"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "386872004",
+            "display": "Irbesartan 150 mg oral tablet"
+          },
+          {
+            "system": "http://www.whocc.no/atc",
+            "code": "C09CA04",
+            "display": "irbesartan"
+          }
+        ],
+        "text": "Irbesartan 150mg tablet"
+      },
+      "status": "active",
+      "manufacturer": {
+        "display": "Generic Pharmaceuticals"
+      },
+      "form": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "385055001",
+            "display": "Tablet dose form"
+          }
+        ],
+        "text": "Tablet"
+      },
+      "ingredient": [
+        {
+          "itemCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "386872009",
+                "display": "Irbesartan"
+              }
+            ],
+            "text": "Irbesartan"
+          },
+          "strength": {
+            "numerator": {
+              "value": 150,
+              "unit": "mg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg"
+            },
+            "denominator": {
+              "value": 1,
+              "unit": "tablet",
+              "system": "http://snomed.info/sct",
+              "code": "428673006"
+            }
+          }
+        }
+      ],
+      "batch": {
+        "lotNumber": "IRB2025-08-002",
+        "expirationDate": "2027-08-01"
+      }
+    },
+    "status": "success"
+  },
+  {
+    "step": "5.5",
+    "stage": "\ud83d\udcdd Treatment Prescription",
+    "resource_type": "MedicationRequest",
+    "filename": "medication_request_qld.json",
+    "resource_id": "jeramy-irbesartan-request-qld",
+    "description": "Additional Irbesartan prescribed for BP control",
+    "response": {
+      "resourceType": "MedicationRequest",
+      "id": "d2287e11-a2b6-46b9-85b7-8ed4e18fd29d",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:45:26.122+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/MedicationRequest"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "usual",
+          "system": "http://qld-gp-surgery.com.au/prescription-id",
+          "value": "QLD-PRESC-20250828-001"
+        }
+      ],
+      "status": "active",
+      "statusReason": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "182840001",
+            "display": "Drug treatment continued"
+          }
+        ]
+      },
+      "intent": "order",
+      "category": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/medicationrequest-category",
+              "code": "outpatient",
+              "display": "Outpatient"
+            }
+          ]
+        }
+      ],
+      "priority": "routine",
+      "medicationReference": {
+        "reference": "Medication/irbesartan-150mg-qld",
+        "display": "Irbesartan 150mg tablet"
+      },
+      "subject": {
+        "reference": "Patient/jeramy-banks-qld",
+        "display": "Jeramy Ezra Banks"
+      },
+      "encounter": {
+        "reference": "Encounter/jeramy-appointment-qld",
+        "display": "Interstate consultation"
+      },
+      "authoredOn": "2025-08-28T09:30:00+10:00",
+      "requester": {
+        "reference": "Practitioner/dr-chen-qld",
+        "display": "Dr. Michael Chen"
+      },
+      "recorder": {
+        "reference": "Practitioner/dr-chen-qld",
+        "display": "Dr. Michael Chen"
+      },
+      "reasonCode": [
+        {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "59621000",
+              "display": "Essential hypertension"
+            }
+          ],
+          "text": "Additional hypertension management - add to existing Amlodipine"
+        }
+      ],
+      "reasonReference": [
+        {
+          "reference": "Condition/jeramy-hypertension-qld",
+          "display": "Essential hypertension confirmed by Queensland GP"
+        }
+      ],
+      "courseOfTherapyType": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy",
+            "code": "continuous",
+            "display": "Continuous long term therapy"
+          }
+        ]
+      },
+      "note": [
+        {
+          "time": "2025-08-28T09:30:00+10:00",
+          "text": "Adding Irbesartan 150mg daily to existing Amlodipine 10mg daily for better BP control. Patient traveling interstate from WA. Continue existing Amlodipine. Follow up with local GP on return to WA. Emergency contact: Margaret Banks +61 412 987 654"
+        }
+      ],
+      "dosageInstruction": [
+        {
+          "sequence": 1,
+          "text": "Take 1 tablet by mouth once daily in the morning, in addition to existing Amlodipine",
+          "additionalInstruction": [
+            {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "311504000",
+                  "display": "With or after food"
+                }
+              ]
+            }
+          ],
+          "timing": {
+            "repeat": {
+              "frequency": 1,
+              "period": 1,
+              "periodUnit": "d",
+              "when": [
+                "MORN"
+              ]
+            }
+          },
+          "route": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "26643006",
+                "display": "Oral route"
+              }
+            ]
+          },
+          "method": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "421521009",
+                "display": "Swallow"
+              }
+            ]
+          },
+          "doseAndRate": [
+            {
+              "type": {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                    "code": "ordered",
+                    "display": "Ordered"
+                  }
+                ]
+              },
+              "doseQuantity": {
+                "value": 1,
+                "unit": "tablet",
+                "system": "http://snomed.info/sct",
+                "code": "428673006"
+              }
+            }
+          ]
+        }
+      ],
+      "dispenseRequest": {
+        "validityPeriod": {
+          "start": "2025-08-28",
+          "end": "2026-02-28"
+        },
+        "numberOfRepeatsAllowed": 5,
+        "quantity": {
+          "value": 30,
+          "unit": "tablet",
+          "system": "http://snomed.info/sct",
+          "code": "428673006"
+        },
+        "expectedSupplyDuration": {
+          "value": 30,
+          "unit": "days",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        },
+        "performer": {
+          "reference": "Organization/qld-gp-surgery",
+          "display": "Brisbane Family Health Centre"
+        }
+      },
+      "substitution": {
+        "allowedBoolean": true,
+        "reason": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "FP",
+              "display": "formulary policy"
+            }
+          ]
+        }
+      }
+    },
+    "status": "success"
+  },
+  {
+    "step": "5.6",
+    "stage": "\ud83d\udce4 Return Communication",
+    "resource_type": "Composition",
+    "filename": "patient_summary_return.json",
+    "resource_id": "jeramy-patient-summary-return-qld",
+    "description": "Summary for WA GP with treatment details",
+    "response": {
+      "resourceType": "Composition",
+      "id": "d1a393e6-14e8-4e32-819d-c4ea8355eed2",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:45:26.763+00:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"
+        ]
+      },
+      "identifier": {
+        "system": "http://qld-gp-surgery.com.au/patient-summary-id",
+        "value": "QLD-IPS-RETURN-20250828-001"
+      },
+      "status": "final",
+      "type": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "11490-0",
+            "display": "Physician Discharge summary"
+          }
+        ]
+      },
+      "category": [
+        {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11503-0",
+              "display": "Medical records"
+            }
+          ]
+        }
+      ],
+      "subject": {
+        "reference": "Patient/jeramy-banks-qld",
+        "display": "Jeramy Ezra Banks"
+      },
+      "encounter": {
+        "reference": "Encounter/jeramy-appointment-qld",
+        "display": "Interstate consultation"
+      },
+      "date": "2025-08-28T09:45:00+10:00",
+      "author": [
+        {
+          "reference": "Practitioner/dr-chen-qld",
+          "display": "Dr. Michael Chen"
+        }
+      ],
+      "title": "Interstate Consultation Summary - Return to WA GP",
+      "confidentiality": "N",
+      "attester": [
+        {
+          "mode": "professional",
+          "time": "2025-08-28T09:45:00+10:00",
+          "party": {
+            "reference": "Practitioner/dr-chen-qld",
+            "display": "Dr. Michael Chen"
+          }
+        }
+      ],
+      "custodian": {
+        "reference": "Organization/qld-gp-surgery",
+        "display": "Brisbane Family Health Centre"
+      },
+      "section": [
+        {
+          "title": "Consultation Summary",
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "29299-5",
+                "display": "Reason for visit Narrative"
+              }
+            ]
+          },
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>Interstate Consultation - 28 August 2025</h3><p><b>Patient:</b> Jeramy Ezra Banks, 73 years old</p><p><b>Presenting Complaint:</b> Feeling unwell during interstate holiday</p><p><b>Assessment:</b> Reviewed patient summary from Perth Family Medical Centre. Confirmed ongoing hypertension with elevated BP 160/92 mmHg (compared to 165/95 mmHg at WA GP).</p><p><b>Management:</b> Added Irbesartan 150mg daily to existing Amlodipine 10mg daily for improved blood pressure control.</p><p><b>Disposition:</b> Patient advised to continue both medications and follow up with you on return to WA.</p></div>"
+          }
+        },
+        {
+          "title": "Medications Added/Changed",
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "10160-0",
+                "display": "History of Medication use Narrative"
+              }
+            ]
+          },
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>New Medication Added:</b></p><ul><li>Irbesartan 150mg once daily in the morning (in addition to existing Amlodipine 10mg daily)</li><li>30 tablets dispensed with 5 repeats</li><li>Patient advised to take with or after food</li></ul><p><b>Existing Medications:</b> Continue Amlodipine 10mg daily as prescribed</p></div>"
+          },
+          "entry": [
+            {
+              "reference": "MedicationRequest/jeramy-irbesartan-request-qld"
+            }
+          ]
+        },
+        {
+          "title": "Assessment and Plan",
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "51847-2",
+                "display": "Evaluation + Plan note"
+              }
+            ]
+          },
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h4>Assessment:</h4><ul><li>Essential hypertension - ongoing, currently suboptimally controlled</li><li>Type 2 diabetes mellitus - stable based on history</li><li>Patient feeling unwell likely related to travel stress and elevated blood pressure</li></ul><h4>Plan:</h4><ul><li>Added Irbesartan 150mg daily to improve BP control</li><li>Continue existing Amlodipine 10mg daily</li><li>Blood pressure monitoring recommended</li><li>Follow up with local WA GP within 2 weeks of return</li><li>Consider further BP medication adjustment if readings remain >140/90 mmHg</li></ul></div>"
+          }
+        },
+        {
+          "title": "Follow-up Instructions",
+          "code": {
+            "coding": [
+              {
+                "system": "http://loinc.org",
+                "code": "69730-0",
+                "display": "Instructions"
+              }
+            ]
+          },
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>For WA GP Follow-up:</b></p><ul><li>Review blood pressure control with dual therapy (Amlodipine + Irbesartan)</li><li>Consider 24-hour ambulatory BP monitoring if office readings remain elevated</li><li>Monitor renal function (eGFR, creatinine) due to ACE inhibitor addition</li><li>Patient has sufficient medication supply for travel period</li><li>Emergency contact during travel: Margaret Banks +61 412 987 654</li></ul><p><b>Patient Education Provided:</b> Continue both medications as prescribed, monitor for any side effects, return to WA GP for follow-up</p></div>"
+          }
+        }
+      ]
+    },
+    "status": "success"
+  }
+]

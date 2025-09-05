@@ -1,0 +1,165 @@
+{
+  "resourceType": "Observation",
+  "id": "jeramy-vitals-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Observation"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "system": "http://wa-gp-surgery.com.au/observation-id",
+      "value": "WA-OBS-VIT-20250826-001"
+    }
+  ],
+  "basedOn": [
+    {
+      "reference": "ServiceRequest/jeramy-vitals-request-wa"
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "85354-9",
+        "display": "Blood pressure panel with all children optional"
+      }
+    ],
+    "text": "Blood Pressure and Blood Sugar"
+  },
+  "subject": {
+    "reference": "Patient/jeramy-banks-wa",
+    "display": "Jeramy Ezra Banks"
+  },
+  "encounter": {
+    "reference": "Encounter/jeramy-visit-wa",
+    "display": "Follow-up visit"
+  },
+  "effectiveDateTime": "2025-08-26T10:45:00+08:00",
+  "issued": "2025-08-26T10:45:00+08:00",
+  "performer": [
+    {
+      "reference": "Practitioner/dr-smith-wa",
+      "display": "Dr. Sarah Smith"
+    }
+  ],
+  "component": [
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 165,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      },
+      "interpretation": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+              "code": "H",
+              "display": "High"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8462-4",
+            "display": "Diastolic blood pressure"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 95,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      },
+      "interpretation": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+              "code": "H",
+              "display": "High"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "33743-4",
+            "display": "Glucose [Mass/volume] in Blood"
+          }
+        ]
+      },
+      "valueQuantity": {
+        "value": 8.2,
+        "unit": "mmol/L",
+        "system": "http://unitsofmeasure.org",
+        "code": "mmol/L"
+      },
+      "interpretation": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+              "code": "H",
+              "display": "High"
+            }
+          ]
+        }
+      ],
+      "referenceRange": [
+        {
+          "low": {
+            "value": 3.9,
+            "unit": "mmol/L",
+            "system": "http://unitsofmeasure.org",
+            "code": "mmol/L"
+          },
+          "high": {
+            "value": 6.1,
+            "unit": "mmol/L",
+            "system": "http://unitsofmeasure.org",
+            "code": "mmol/L"
+          },
+          "text": "Normal fasting glucose range"
+        }
+      ]
+    }
+  ],
+  "referenceRange": [
+    {
+      "text": "Normal blood pressure: Systolic <120 mmHg, Diastolic <80 mmHg"
+    }
+  ]
+}

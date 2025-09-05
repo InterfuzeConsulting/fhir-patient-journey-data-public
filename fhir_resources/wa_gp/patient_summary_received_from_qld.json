@@ -1,0 +1,131 @@
+{
+  "resourceType": "Composition",
+  "id": "jeramy-return-summary-received-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"]
+  },
+  "identifier": {
+    "system": "http://wa-gp-surgery.com.au/received-summary-id",
+    "value": "WA-REC-SUMMARY-20250828-001"
+  },
+  "status": "final",
+  "type": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "11490-0",
+        "display": "Physician Discharge summary"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "11503-0",
+          "display": "Medical records"
+        }
+      ]
+    }
+  ],
+  "subject": {
+    "reference": "Patient/jeramy-banks-wa",
+    "display": "Jeramy Ezra Banks"
+  },
+  "date": "2025-08-28T12:00:00+08:00",
+  "author": [
+    {
+      "reference": "Practitioner/dr-chen-qld-received",
+      "display": "Dr. Michael Chen (Queensland GP)"
+    }
+  ],
+  "title": "Interstate Consultation Summary - Received from Brisbane Family Health Centre",
+  "confidentiality": "N",
+  "custodian": {
+    "reference": "Organization/wa-gp-surgery",
+    "display": "Perth Family Medical Centre"
+  },
+  "section": [
+    {
+      "title": "Interstate Consultation Summary",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "29299-5",
+            "display": "Reason for visit Narrative"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>Interstate Consultation Summary - 28 August 2025</h3><p><b>Consulting Provider:</b> Dr. Michael Chen, Brisbane Family Health Centre, Queensland</p><p><b>Patient:</b> Jeramy Ezra Banks, 73 years old</p><p><b>Presenting Complaint:</b> Patient felt unwell during interstate holiday in Queensland</p><p><b>Clinical Assessment:</b> Dr. Chen reviewed the patient summary we provided and conducted a thorough assessment. Blood pressure remains elevated at 160/92 mmHg (compared to our reading of 165/95 mmHg).</p><p><b>Treatment Provided:</b> Dr. Chen has added Irbesartan 150mg daily to the existing Amlodipine 10mg daily regimen for improved blood pressure control.</p><p><b>Recommendations:</b> Patient advised to continue both medications and follow up with us on return to WA for ongoing management.</p></div>"
+      }
+    },
+    {
+      "title": "Additional Medications Prescribed",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h4>New Medication Added by Queensland GP:</h4><ul><li><b>Irbesartan 150mg</b> - One tablet once daily in the morning</li><li>Take with or after food</li><li>30 tablets dispensed with 5 repeats</li><li>To be taken in addition to existing Amlodipine 10mg daily</li></ul><h4>Existing Medications:</h4><ul><li><b>Amlodipine 10mg daily</b> - Continue as previously prescribed</li></ul></div>"
+      }
+    },
+    {
+      "title": "Clinical Findings",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "8716-3",
+            "display": "Vital signs"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h4>Vital Signs Assessment by Queensland GP:</h4><ul><li><b>Blood Pressure:</b> 160/92 mmHg (slight improvement from our 165/95 mmHg)</li><li><b>Assessment:</b> Hypertension remains suboptimally controlled</li><li><b>Clinical Notes:</b> Patient reported compliance with Amlodipine. Dual therapy now initiated.</li></ul></div>"
+      }
+    },
+    {
+      "title": "Follow-up Plan",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "18776-5",
+            "display": "Plan of care note"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h4>Recommended Follow-up Actions for Local WA GP:</h4><ul><li><b>Blood Pressure Monitoring:</b> Review BP control with dual therapy (Amlodipine + Irbesartan)</li><li><b>Consider 24-hour ABPM:</b> If office readings remain elevated (>140/90 mmHg)</li><li><b>Renal Function:</b> Monitor eGFR and creatinine due to ACE inhibitor addition</li><li><b>Medication Review:</b> Patient has sufficient supply for travel period</li><li><b>Follow-up Timing:</b> Recommend review within 2 weeks of return to WA</li><li><b>Further Adjustment:</b> Consider additional BP medications if dual therapy insufficient</li></ul><h4>Patient Education:</h4><ul><li>Continue both medications as prescribed</li><li>Monitor for any side effects</li><li>Return to local WA GP for ongoing management</li></ul></div>"
+      }
+    },
+    {
+      "title": "Interstate Provider Details",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "48765-2",
+            "display": "Allergies and adverse reactions Document"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h4>Consulting Provider:</h4><ul><li><b>Provider:</b> Dr. Michael Chen</li><li><b>Qualifications:</b> MBBS, FRACGP</li><li><b>Practice:</b> Brisbane Family Health Centre</li><li><b>Location:</b> 321 Health Street, Level 3, Brisbane, QLD 4000</li><li><b>Contact:</b> +61 7 3456 7890</li><li><b>Provider Number:</b> 3456789B</li></ul><h4>Summary Date:</b> 28 August 2025, 9:45 AM (QLD time)</h4></div>"
+      }
+    }
+  ]
+}

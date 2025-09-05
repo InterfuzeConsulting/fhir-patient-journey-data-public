@@ -1,0 +1,137 @@
+{
+  "resourceType": "Patient",
+  "id": "jeramy-banks-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Patient"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR",
+            "display": "Medical record number"
+          }
+        ]
+      },
+      "system": "http://wa-gp-surgery.com.au/patient-id",
+      "value": "WA-MRN-12345"
+    },
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MC",
+            "display": "Patient's Medicare Number"
+          }
+        ]
+      },
+      "system": "http://ns.electronichealth.net.au/id/medicare-number",
+      "value": "1234567890"
+    }
+  ],
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "family": "Banks",
+      "given": ["Jeramy", "Ezra"],
+      "prefix": ["Mr"]
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "+61 8 9123 4567",
+      "use": "home"
+    },
+    {
+      "system": "phone",
+      "value": "+61 412 345 678",
+      "use": "mobile"
+    },
+    {
+      "system": "email",
+      "value": "jeramy.banks@email.com",
+      "use": "home"
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1951-03-15",
+  "address": [
+    {
+      "use": "home",
+      "type": "physical",
+      "line": ["123 Riverside Drive"],
+      "city": "Perth",
+      "district": "Western Australia",
+      "state": "WA",
+      "postalCode": "6000",
+      "country": "AU"
+    }
+  ],
+  "maritalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+        "code": "M",
+        "display": "Married"
+      }
+    ]
+  },
+  "contact": [
+    {
+      "relationship": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+              "code": "C",
+              "display": "Emergency Contact"
+            }
+          ]
+        }
+      ],
+      "name": {
+        "family": "Banks",
+        "given": ["Margaret"],
+        "prefix": ["Mrs"]
+      },
+      "telecom": [
+        {
+          "system": "phone",
+          "value": "+61 412 987 654",
+          "use": "mobile"
+        }
+      ]
+    }
+  ],
+  "communication": [
+    {
+      "language": {
+        "coding": [
+          {
+            "system": "urn:ietf:bcp:47",
+            "code": "en-AU",
+            "display": "English (Australia)"
+          }
+        ]
+      },
+      "preferred": true
+    }
+  ],
+  "generalPractitioner": [
+    {
+      "reference": "Practitioner/dr-smith-wa",
+      "display": "Dr. Sarah Smith"
+    }
+  ],
+  "managingOrganization": {
+    "reference": "Organization/wa-gp-surgery",
+    "display": "Perth Family Medical Centre"
+  }
+}

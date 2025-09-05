@@ -1,0 +1,422 @@
+{
+  "resourceType": "Bundle",
+  "id": "jeramy-patient-summary-bundle-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/uv/ips/StructureDefinition/Bundle-uv-ips"]
+  },
+  "identifier": {
+    "system": "http://wa-gp-surgery.com.au/patient-summary-bundle-id",
+    "value": "WA-IPS-BUNDLE-20250826-001"
+  },
+  "type": "document",
+  "timestamp": "2025-08-26T11:10:00+08:00",
+  "entry": [
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Composition/jeramy-patient-summary-wa",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "jeramy-patient-summary-wa",
+        "meta": {
+          "profile": ["http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"]
+        },
+        "identifier": {
+          "system": "http://wa-gp-surgery.com.au/patient-summary-id",
+          "value": "WA-IPS-20250826-001"
+        },
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "60591-5",
+              "display": "Patient summary Document"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/jeramy-banks-wa",
+          "display": "Jeramy Ezra Banks"
+        },
+        "date": "2025-08-26T11:10:00+08:00",
+        "author": [
+          {
+            "reference": "Practitioner/dr-smith-wa",
+            "display": "Dr. Sarah Smith"
+          }
+        ],
+        "title": "International Patient Summary for Interstate Care",
+        "custodian": {
+          "reference": "Organization/wa-gp-surgery",
+          "display": "Perth Family Medical Centre"
+        },
+        "section": [
+          {
+            "title": "Active Problems",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "11450-4",
+                  "display": "Problem list - Reported"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Active Conditions:</b></p><ul><li>Essential hypertension (ongoing since 2023)</li><li>Type 2 diabetes mellitus (ongoing since 2022)</li></ul></div>"
+            },
+            "entry": [
+              {
+                "reference": "Condition/jeramy-hypertension-wa"
+              },
+              {
+                "reference": "Condition/jeramy-diabetes-wa"
+              }
+            ]
+          },
+          {
+            "title": "Current Medications",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "10160-0",
+                  "display": "History of Medication use Narrative"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Current Medications:</b></p><ul><li>Amlodipine 10mg once daily (for hypertension)</li></ul></div>"
+            },
+            "entry": [
+              {
+                "reference": "MedicationRequest/jeramy-amlodipine-request-wa"
+              }
+            ]
+          },
+          {
+            "title": "Vital Signs",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8716-3",
+                  "display": "Vital signs"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Recent Vital Signs (2025-08-26):</b></p><ul><li>Blood Pressure: 165/95 mmHg (elevated)</li><li>Blood Glucose: 8.2 mmol/L (elevated)</li></ul></div>"
+            },
+            "entry": [
+              {
+                "reference": "Observation/jeramy-vitals-wa"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Patient/jeramy-banks-wa",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "jeramy-banks-wa",
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MC",
+                  "display": "Patient's Medicare Number"
+                }
+              ]
+            },
+            "system": "http://ns.electronichealth.net.au/id/medicare-number",
+            "value": "1234567890"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Banks",
+            "given": ["Jeramy", "Ezra"],
+            "prefix": ["Mr"]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1951-03-15",
+        "address": [
+          {
+            "use": "home",
+            "line": ["123 Riverside Drive"],
+            "city": "Perth",
+            "state": "WA",
+            "postalCode": "6000",
+            "country": "AU"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Practitioner/dr-smith-wa",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "dr-smith-wa",
+        "identifier": [
+          {
+            "use": "official",
+            "system": "http://ns.electronichealth.net.au/id/medicare-provider-number",
+            "value": "2345678A"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Smith",
+            "given": ["Sarah", "Jane"],
+            "prefix": ["Dr"]
+          }
+        ],
+        "gender": "female"
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Organization/wa-gp-surgery",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "wa-gp-surgery",
+        "name": "Perth Family Medical Centre",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "+61 8 9876 5432"
+          }
+        ],
+        "address": [
+          {
+            "line": ["456 Medical Plaza"],
+            "city": "Perth",
+            "state": "WA",
+            "postalCode": "6000",
+            "country": "AU"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Condition/jeramy-hypertension-wa",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "jeramy-hypertension-wa",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "59621000",
+              "display": "Essential hypertension"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/jeramy-banks-wa"
+        },
+        "onsetDateTime": "2023-05-15",
+        "recordedDate": "2025-08-26T10:50:00+08:00"
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Condition/jeramy-diabetes-wa",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "jeramy-diabetes-wa",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "44054006",
+              "display": "Diabetes mellitus type 2"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/jeramy-banks-wa"
+        },
+        "onsetDateTime": "2022-11-10",
+        "recordedDate": "2025-08-26T10:50:00+08:00"
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/MedicationRequest/jeramy-amlodipine-request-wa",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "jeramy-amlodipine-request-wa",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "108537001",
+              "display": "Amlodipine 10 mg oral tablet"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/jeramy-banks-wa"
+        },
+        "authoredOn": "2025-08-26T10:55:00+08:00",
+        "requester": {
+          "reference": "Practitioner/dr-smith-wa"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth once daily in the morning",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://wa-gp-surgery.com.au/fhir/Observation/jeramy-vitals-wa",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "jeramy-vitals-wa",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/jeramy-banks-wa"
+        },
+        "effectiveDateTime": "2025-08-26T10:45:00+08:00",
+        "performer": [
+          {
+            "reference": "Practitioner/dr-smith-wa"
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 165,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 95,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "33743-4",
+                  "display": "Glucose [Mass/volume] in Blood"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 8.2,
+              "unit": "mmol/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "mmol/L"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "resourceType": "Practitioner",
+  "id": "dr-smith-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Practitioner"]
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "PRN",
+            "display": "Provider number"
+          }
+        ]
+      },
+      "system": "http://ns.electronichealth.net.au/id/medicare-provider-number",
+      "value": "2345678A"
+    },
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "AHPRA",
+            "display": "Australian Health Practitioner Regulation Agency"
+          }
+        ]
+      },
+      "system": "http://hl7.org.au/id/ahpra-registration-number",
+      "value": "MED0000123456"
+    }
+  ],
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "family": "Smith",
+      "given": ["Sarah", "Jane"],
+      "prefix": ["Dr"],
+      "suffix": ["MBBS", "FRACGP"]
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "+61 8 9876 5432",
+      "use": "work"
+    },
+    {
+      "system": "email",
+      "value": "dr.smith@perthfamilymed.com.au",
+      "use": "work"
+    }
+  ],
+  "gender": "female",
+  "birthDate": "1975-08-22",
+  "address": [
+    {
+      "use": "work",
+      "type": "physical",
+      "line": ["456 Medical Plaza", "Suite 12"],
+      "city": "Perth",
+      "district": "Western Australia", 
+      "state": "WA",
+      "postalCode": "6000",
+      "country": "AU"
+    }
+  ],
+  "qualification": [
+    {
+      "identifier": [
+        {
+          "use": "official",
+          "system": "http://example.org/university-degree-id",
+          "value": "UWA-MED-2000-123"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0360",
+            "code": "MD",
+            "display": "Doctor of Medicine"
+          }
+        ],
+        "text": "Bachelor of Medicine, Bachelor of Surgery"
+      },
+      "period": {
+        "start": "2000-03-01"
+      },
+      "issuer": {
+        "display": "University of Western Australia"
+      }
+    },
+    {
+      "identifier": [
+        {
+          "use": "official",
+          "system": "http://example.org/fellowship-id",
+          "value": "RACGP-2005-456"
+        }
+      ],
+      "code": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "309343006",
+            "display": "Physician"
+          }
+        ],
+        "text": "Fellowship of the Royal Australian College of General Practitioners"
+      },
+      "period": {
+        "start": "2005-11-01"
+      },
+      "issuer": {
+        "display": "Royal Australian College of General Practitioners"
+      }
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+[
+  {
+    "step": "2.1",
+    "stage": "\ud83c\udfe5 Healthcare Facility Setup",
+    "resource_type": "Organization",
+    "filename": "organization.json",
+    "resource_id": "qld-gp-surgery",
+    "description": "Brisbane Family Health Centre registration",
+    "response": {
+      "resourceType": "Organization",
+      "id": "c37e4769-40ea-441f-beb5-28ca436b443d",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:38:50.624+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Organization"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "official",
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org.au/CodeSystem/v2-0203",
+                "code": "NOI",
+                "display": "National Organisation Identifier"
+              }
+            ]
+          },
+          "system": "http://ns.electronichealth.net.au/id/hi/hpio/1.0",
+          "value": "8003628233352999"
+        },
+        {
+          "use": "secondary",
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                "code": "ABN",
+                "display": "Australian Business Number"
+              }
+            ]
+          },
+          "system": "http://hl7.org.au/id/abn",
+          "value": "98765432109"
+        }
+      ],
+      "active": true,
+      "type": [
+        {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "288565001",
+              "display": "Medical center"
+            }
+          ],
+          "text": "General Practice"
+        }
+      ],
+      "name": "Brisbane Family Health Centre",
+      "alias": [
+        "BFHC"
+      ],
+      "telecom": [
+        {
+          "system": "phone",
+          "value": "+61 7 3456 7890",
+          "use": "work"
+        },
+        {
+          "system": "fax",
+          "value": "+61 7 3456 7891",
+          "use": "work"
+        },
+        {
+          "system": "email",
+          "value": "admin@brisbanefamilyhealth.com.au",
+          "use": "work"
+        },
+        {
+          "system": "url",
+          "value": "https://www.brisbanefamilyhealth.com.au",
+          "use": "work"
+        }
+      ],
+      "address": [
+        {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "321 Health Street",
+            "Level 3"
+          ],
+          "city": "Brisbane",
+          "district": "Queensland",
+          "state": "QLD",
+          "postalCode": "4000",
+          "country": "AU"
+        },
+        {
+          "use": "work",
+          "type": "postal",
+          "line": [
+            "PO Box 5678"
+          ],
+          "city": "Brisbane",
+          "district": "Queensland",
+          "state": "QLD",
+          "postalCode": "4001",
+          "country": "AU"
+        }
+      ],
+      "contact": [
+        {
+          "purpose": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/contactentity-type",
+                "code": "ADMIN",
+                "display": "Administrative"
+              }
+            ]
+          },
+          "name": {
+            "use": "official",
+            "family": "Wong",
+            "given": [
+              "Lisa"
+            ],
+            "prefix": [
+              "Ms"
+            ]
+          },
+          "telecom": [
+            {
+              "system": "phone",
+              "value": "+61 7 3456 7890",
+              "use": "work"
+            },
+            {
+              "system": "email",
+              "value": "lisa.wong@brisbanefamilyhealth.com.au",
+              "use": "work"
+            }
+          ]
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "step": "2.2",
+    "stage": "\ud83d\udc68\u200d\u2695\ufe0f Healthcare Provider Setup",
+    "resource_type": "Practitioner",
+    "filename": "practitioner.json",
+    "resource_id": "dr-chen-qld",
+    "description": "Dr. Michael Chen - Queensland GP",
+    "response": {
+      "resourceType": "Practitioner",
+      "id": "930ab6c0-4623-41a4-b060-98ca9f59bbbd",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:38:51.686+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Practitioner"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "official",
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                "code": "PRN",
+                "display": "Provider number"
+              }
+            ]
+          },
+          "system": "http://ns.electronichealth.net.au/id/medicare-provider-number",
+          "value": "3456789B"
+        },
+        {
+          "use": "official",
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                "code": "AHPRA",
+                "display": "Australian Health Practitioner Regulation Agency"
+              }
+            ]
+          },
+          "system": "http://hl7.org.au/id/ahpra-registration-number",
+          "value": "MED0000789012"
+        }
+      ],
+      "active": true,
+      "name": [
+        {
+          "use": "official",
+          "family": "Chen",
+          "given": [
+            "Michael",
+            "Wei"
+          ],
+          "prefix": [
+            "Dr"
+          ],
+          "suffix": [
+            "MBBS",
+            "FRACGP"
+          ]
+        }
+      ],
+      "telecom": [
+        {
+          "system": "phone",
+          "value": "+61 7 3456 7890",
+          "use": "work"
+        },
+        {
+          "system": "email",
+          "value": "dr.chen@brisbanefamilyhealth.com.au",
+          "use": "work"
+        }
+      ],
+      "address": [
+        {
+          "use": "work",
+          "type": "physical",
+          "line": [
+            "321 Health Street",
+            "Level 3"
+          ],
+          "city": "Brisbane",
+          "district": "Queensland",
+          "state": "QLD",
+          "postalCode": "4000",
+          "country": "AU"
+        }
+      ],
+      "gender": "male",
+      "birthDate": "1980-11-12",
+      "qualification": [
+        {
+          "identifier": [
+            {
+              "use": "official",
+              "system": "http://example.org/university-degree-id",
+              "value": "UQ-MED-2005-789"
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0360",
+                "code": "MD",
+                "display": "Doctor of Medicine"
+              }
+            ],
+            "text": "Bachelor of Medicine, Bachelor of Surgery"
+          },
+          "period": {
+            "start": "2005-03-01"
+          },
+          "issuer": {
+            "display": "University of Queensland"
+          }
+        },
+        {
+          "identifier": [
+            {
+              "use": "official",
+              "system": "http://example.org/fellowship-id",
+              "value": "RACGP-2010-789"
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "309343006",
+                "display": "Physician"
+              }
+            ],
+            "text": "Fellowship of the Royal Australian College of General Practitioners"
+          },
+          "period": {
+            "start": "2010-11-01"
+          },
+          "issuer": {
+            "display": "Royal Australian College of General Practitioners"
+          }
+        }
+      ]
+    },
+    "status": "success"
+  },
+  {
+    "step": "2.3",
+    "stage": "\ud83d\udc64 Patient Registration",
+    "resource_type": "Patient",
+    "filename": "patient.json",
+    "resource_id": "jeramy-banks-qld",
+    "description": "Jeramy Banks - Interstate patient record",
+    "response": {
+      "resourceType": "Patient",
+      "id": "bb17ddda-8887-40c3-bbe8-5b6c08c44f42",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2025-08-26T16:38:52.374+00:00",
+        "profile": [
+          "http://hl7.org/fhir/StructureDefinition/Patient"
+        ]
+      },
+      "identifier": [
+        {
+          "use": "usual",
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                "code": "MR",
+                "display": "Medical record number"
+              }
+            ]
+          },
+          "system": "http://qld-gp-surgery.com.au/patient-id",
+          "value": "QLD-MRN-67890"
+        },
+        {
+          "use": "official",
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                "code": "MC",
+                "display": "Patient's Medicare Number"
+              }
+            ]
+          },
+          "system": "http://ns.electronichealth.net.au/id/medicare-number",
+          "value": "1234567890"
+        }
+      ],
+      "active": true,
+      "name": [
+        {
+          "use": "official",
+          "family": "Banks",
+          "given": [
+            "Jeramy",
+            "Ezra"
+          ],
+          "prefix": [
+            "Mr"
+          ]
+        }
+      ],
+      "telecom": [
+        {
+          "system": "phone",
+          "value": "+61 8 9123 4567",
+          "use": "home"
+        },
+        {
+          "system": "phone",
+          "value": "+61 412 345 678",
+          "use": "mobile"
+        },
+        {
+          "system": "email",
+          "value": "jeramy.banks@email.com",
+          "use": "home"
+        }
+      ],
+      "gender": "male",
+      "birthDate": "1951-03-15",
+      "address": [
+        {
+          "use": "home",
+          "type": "physical",
+          "line": [
+            "123 Riverside Drive"
+          ],
+          "city": "Perth",
+          "district": "Western Australia",
+          "state": "WA",
+          "postalCode": "6000",
+          "country": "AU"
+        },
+        {
+          "use": "temp",
+          "type": "physical",
+          "line": [
+            "789 Holiday Resort",
+            "Gold Coast"
+          ],
+          "city": "Brisbane",
+          "district": "Queensland",
+          "state": "QLD",
+          "postalCode": "4000",
+          "country": "AU",
+          "period": {
+            "start": "2025-08-25",
+            "end": "2025-09-05"
+          }
+        }
+      ],
+      "maritalStatus": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+            "code": "M",
+            "display": "Married"
+          }
+        ]
+      },
+      "contact": [
+        {
+          "relationship": [
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
+                  "code": "C",
+                  "display": "Emergency Contact"
+                }
+              ]
+            }
+          ],
+          "name": {
+            "family": "Banks",
+            "given": [
+              "Margaret"
+            ],
+            "prefix": [
+              "Mrs"
+            ]
+          },
+          "telecom": [
+            {
+              "system": "phone",
+              "value": "+61 412 987 654",
+              "use": "mobile"
+            }
+          ]
+        }
+      ],
+      "communication": [
+        {
+          "language": {
+            "coding": [
+              {
+                "system": "urn:ietf:bcp:47",
+                "code": "en-AU",
+                "display": "English (Australia)"
+              }
+            ]
+          },
+          "preferred": true
+        }
+      ],
+      "generalPractitioner": [
+        {
+          "reference": "Practitioner/dr-chen-qld",
+          "display": "Dr. Michael Chen"
+        }
+      ],
+      "managingOrganization": {
+        "reference": "Organization/qld-gp-surgery",
+        "display": "Brisbane Family Health Centre"
+      }
+    },
+    "status": "success"
+  }
+]

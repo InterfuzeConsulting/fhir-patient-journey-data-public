@@ -1,0 +1,151 @@
+{
+  "resourceType": "Encounter",
+  "id": "jeramy-appointment-qld",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Encounter"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "system": "http://qld-gp-surgery.com.au/encounter-id",
+      "value": "QLD-ENC-APP-20250828-001"
+    }
+  ],
+  "status": "finished",
+  "statusHistory": [
+    {
+      "status": "planned",
+      "period": {
+        "start": "2025-08-27T16:00:00+10:00",
+        "end": "2025-08-28T09:00:00+10:00"
+      }
+    },
+    {
+      "status": "arrived",
+      "period": {
+        "start": "2025-08-28T08:55:00+10:00",
+        "end": "2025-08-28T09:00:00+10:00"
+      }
+    },
+    {
+      "status": "in-progress",
+      "period": {
+        "start": "2025-08-28T09:00:00+10:00",
+        "end": "2025-08-28T09:45:00+10:00"
+      }
+    },
+    {
+      "status": "finished",
+      "period": {
+        "start": "2025-08-28T09:45:00+10:00"
+      }
+    }
+  ],
+  "class": {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+    "code": "AMB",
+    "display": "ambulatory"
+  },
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "308335008",
+          "display": "Patient encounter procedure"
+        }
+      ],
+      "text": "Interstate patient consultation"
+    }
+  ],
+  "serviceType": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "408443003",
+        "display": "General medical practice"
+      }
+    ]
+  },
+  "priority": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActPriority",
+        "code": "R",
+        "display": "routine"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/jeramy-banks-qld",
+    "display": "Jeramy Ezra Banks"
+  },
+  "participant": [
+    {
+      "type": [
+        {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
+              "code": "PPRF",
+              "display": "primary performer"
+            }
+          ]
+        }
+      ],
+      "individual": {
+        "reference": "Practitioner/dr-chen-qld",
+        "display": "Dr. Michael Chen"
+      }
+    }
+  ],
+  "appointment": [
+    {
+      "reference": "Appointment/jeramy-appointment-qld-20250828"
+    }
+  ],
+  "period": {
+    "start": "2025-08-28T09:00:00+10:00",
+    "end": "2025-08-28T09:45:00+10:00"
+  },
+  "length": {
+    "value": 45,
+    "unit": "min",
+    "system": "http://unitsofmeasure.org",
+    "code": "min"
+  },
+  "reasonCode": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "162673000",
+          "display": "General examination of patient"
+        }
+      ],
+      "text": "Interstate patient feeling unwell, requesting medical assessment"
+    }
+  ],
+  "diagnosis": [
+    {
+      "condition": {
+        "reference": "Condition/jeramy-hypertension-qld",
+        "display": "Essential hypertension"
+      },
+      "use": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/diagnosis-role",
+            "code": "AD",
+            "display": "Admission diagnosis"
+          }
+        ]
+      },
+      "rank": 1
+    }
+  ],
+  "serviceProvider": {
+    "reference": "Organization/qld-gp-surgery",
+    "display": "Brisbane Family Health Centre"
+  }
+}

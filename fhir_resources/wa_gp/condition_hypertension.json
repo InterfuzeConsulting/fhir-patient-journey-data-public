@@ -1,0 +1,112 @@
+{
+  "resourceType": "Condition",
+  "id": "jeramy-hypertension-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Condition"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "system": "http://wa-gp-surgery.com.au/condition-id",
+      "value": "WA-COND-HTN-20250826-001"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active",
+        "display": "Active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed",
+        "display": "Confirmed"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis",
+          "display": "Encounter Diagnosis"
+        }
+      ]
+    }
+  ],
+  "severity": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "24484000",
+        "display": "Severe"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "59621000",
+        "display": "Essential hypertension"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10",
+        "code": "I10",
+        "display": "Essential (primary) hypertension"
+      }
+    ],
+    "text": "High blood pressure (hypertension)"
+  },
+  "subject": {
+    "reference": "Patient/jeramy-banks-wa",
+    "display": "Jeramy Ezra Banks"
+  },
+  "encounter": {
+    "reference": "Encounter/jeramy-visit-wa",
+    "display": "Follow-up visit"
+  },
+  "onsetDateTime": "2023-05-15",
+  "recordedDate": "2025-08-26T10:50:00+08:00",
+  "recorder": {
+    "reference": "Practitioner/dr-smith-wa",
+    "display": "Dr. Sarah Smith"
+  },
+  "asserter": {
+    "reference": "Practitioner/dr-smith-wa",
+    "display": "Dr. Sarah Smith"
+  },
+  "evidence": [
+    {
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "271649006",
+              "display": "Systolic blood pressure"
+            }
+          ]
+        }
+      ],
+      "detail": [
+        {
+          "reference": "Observation/jeramy-vitals-wa",
+          "display": "Blood pressure reading 165/95 mmHg"
+        }
+      ]
+    }
+  ],
+  "note": [
+    {
+      "time": "2025-08-26T10:50:00+08:00",
+      "text": "Patient presents with elevated blood pressure 165/95 mmHg. Long-standing hypertension, currently managed with medication. Patient planning interstate travel - medication management and patient summary to be updated."
+    }
+  ]
+}

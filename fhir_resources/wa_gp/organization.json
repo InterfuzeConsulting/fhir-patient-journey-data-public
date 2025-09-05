@@ -1,0 +1,127 @@
+{
+  "resourceType": "Organization",
+  "id": "wa-gp-surgery",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Organization"]
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org.au/CodeSystem/v2-0203",
+            "code": "NOI",
+            "display": "National Organisation Identifier"
+          }
+        ]
+      },
+      "system": "http://ns.electronichealth.net.au/id/hi/hpio/1.0",
+      "value": "8003628233352432"
+    },
+    {
+      "use": "secondary",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "ABN",
+            "display": "Australian Business Number"
+          }
+        ]
+      },
+      "system": "http://hl7.org.au/id/abn",
+      "value": "12345678901"
+    }
+  ],
+  "active": true,
+  "type": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "288565001",
+          "display": "Medical center"
+        }
+      ],
+      "text": "General Practice"
+    }
+  ],
+  "name": "Perth Family Medical Centre",
+  "alias": ["PFMC"],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "+61 8 9876 5432",
+      "use": "work"
+    },
+    {
+      "system": "fax",
+      "value": "+61 8 9876 5433",
+      "use": "work"
+    },
+    {
+      "system": "email",
+      "value": "admin@perthfamilymed.com.au",
+      "use": "work"
+    },
+    {
+      "system": "url",
+      "value": "https://www.perthfamilymed.com.au",
+      "use": "work"
+    }
+  ],
+  "address": [
+    {
+      "use": "work",
+      "type": "physical",
+      "line": ["456 Medical Plaza", "Suite 12"],
+      "city": "Perth",
+      "district": "Western Australia",
+      "state": "WA",
+      "postalCode": "6000",
+      "country": "AU"
+    },
+    {
+      "use": "work",
+      "type": "postal",
+      "line": ["PO Box 1234"],
+      "city": "Perth",
+      "district": "Western Australia",
+      "state": "WA",
+      "postalCode": "6001",
+      "country": "AU"
+    }
+  ],
+  "contact": [
+    {
+      "purpose": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/contactentity-type",
+            "code": "ADMIN",
+            "display": "Administrative"
+          }
+        ]
+      },
+      "name": {
+        "use": "official",
+        "family": "Johnson",
+        "given": ["Patricia"],
+        "prefix": ["Ms"]
+      },
+      "telecom": [
+        {
+          "system": "phone",
+          "value": "+61 8 9876 5432",
+          "use": "work"
+        },
+        {
+          "system": "email",
+          "value": "patricia.johnson@perthfamilymed.com.au",
+          "use": "work"
+        }
+      ]
+    }
+  ]
+}

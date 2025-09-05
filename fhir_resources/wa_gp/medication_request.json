@@ -1,0 +1,173 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "jeramy-amlodipine-request-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/MedicationRequest"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "system": "http://wa-gp-surgery.com.au/prescription-id",
+      "value": "WA-PRESC-20250826-001"
+    }
+  ],
+  "status": "active",
+  "statusReason": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "182840001",
+        "display": "Drug treatment continued"
+      }
+    ]
+  },
+  "intent": "order",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/medicationrequest-category",
+          "code": "outpatient",
+          "display": "Outpatient"
+        }
+      ]
+    }
+  ],
+  "priority": "routine",
+  "medicationReference": {
+    "reference": "Medication/amlodipine-10mg-wa",
+    "display": "Amlodipine 10mg tablet"
+  },
+  "subject": {
+    "reference": "Patient/jeramy-banks-wa",
+    "display": "Jeramy Ezra Banks"
+  },
+  "encounter": {
+    "reference": "Encounter/jeramy-visit-wa",
+    "display": "Follow-up visit"
+  },
+  "authoredOn": "2025-08-26T10:55:00+08:00",
+  "requester": {
+    "reference": "Practitioner/dr-smith-wa",
+    "display": "Dr. Sarah Smith"
+  },
+  "recorder": {
+    "reference": "Practitioner/dr-smith-wa",
+    "display": "Dr. Sarah Smith"
+  },
+  "reasonCode": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "59621000",
+          "display": "Essential hypertension"
+        }
+      ],
+      "text": "Hypertension management"
+    }
+  ],
+  "reasonReference": [
+    {
+      "reference": "Condition/jeramy-hypertension-wa",
+      "display": "Essential hypertension"
+    }
+  ],
+  "courseOfTherapyType": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy",
+        "code": "continuous",
+        "display": "Continuous long term therapy"
+      }
+    ]
+  },
+  "dosageInstruction": [
+    {
+      "sequence": 1,
+      "text": "Take 1 tablet by mouth once daily in the morning",
+      "timing": {
+        "repeat": {
+          "frequency": 1,
+          "period": 1,
+          "periodUnit": "d",
+          "when": [
+            "MORN"
+          ]
+        }
+      },
+      "route": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "26643006",
+            "display": "Oral route"
+          }
+        ]
+      },
+      "method": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "421521009",
+            "display": "Swallow"
+          }
+        ]
+      },
+      "doseAndRate": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/dose-rate-type",
+                "code": "ordered",
+                "display": "Ordered"
+              }
+            ]
+          },
+          "doseQuantity": {
+            "value": 1,
+            "unit": "tablet",
+            "system": "http://snomed.info/sct",
+            "code": "428673006"
+          }
+        }
+      ]
+    }
+  ],
+  "dispenseRequest": {
+    "validityPeriod": {
+      "start": "2025-08-26",
+      "end": "2026-02-26"
+    },
+    "numberOfRepeatsAllowed": 5,
+    "quantity": {
+      "value": 30,
+      "unit": "tablet",
+      "system": "http://snomed.info/sct",
+      "code": "428673006"
+    },
+    "expectedSupplyDuration": {
+      "value": 30,
+      "unit": "days",
+      "system": "http://unitsofmeasure.org",
+      "code": "d"
+    },
+    "performer": {
+      "reference": "Organization/wa-gp-surgery",
+      "display": "Perth Family Medical Centre"
+    }
+  },
+  "substitution": {
+    "allowedBoolean": true,
+    "reason": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+          "code": "CT",
+          "display": "continuing therapy"
+        }
+      ]
+    }
+  }
+}

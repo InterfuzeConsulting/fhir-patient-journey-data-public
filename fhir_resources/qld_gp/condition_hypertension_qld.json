@@ -1,0 +1,116 @@
+{
+  "resourceType": "Condition",
+  "id": "jeramy-hypertension-qld",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Condition"]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "system": "http://qld-gp-surgery.com.au/condition-id",
+      "value": "QLD-COND-HTN-20250828-001"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active",
+        "display": "Active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed",
+        "display": "Confirmed"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis",
+          "display": "Encounter Diagnosis"
+        }
+      ]
+    }
+  ],
+  "severity": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "24484000",
+        "display": "Severe"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "59621000",
+        "display": "Essential hypertension"
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10",
+        "code": "I10",
+        "display": "Essential (primary) hypertension"
+      }
+    ],
+    "text": "High blood pressure (hypertension) - confirmed by Queensland GP"
+  },
+  "subject": {
+    "reference": "Patient/jeramy-banks-qld",
+    "display": "Jeramy Ezra Banks"
+  },
+  "encounter": {
+    "reference": "Encounter/jeramy-appointment-qld",
+    "display": "Interstate consultation"
+  },
+  "onsetDateTime": "2023-05-15",
+  "recordedDate": "2025-08-28T09:20:00+10:00",
+  "recorder": {
+    "reference": "Practitioner/dr-chen-qld",
+    "display": "Dr. Michael Chen"
+  },
+  "asserter": {
+    "reference": "Practitioner/dr-chen-qld",
+    "display": "Dr. Michael Chen"
+  },
+  "evidence": [
+    {
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "271649006",
+              "display": "Systolic blood pressure"
+            }
+          ]
+        }
+      ],
+      "detail": [
+        {
+          "reference": "Observation/jeramy-vitals-qld",
+          "display": "Blood pressure reading 160/92 mmHg"
+        },
+        {
+          "reference": "Observation/jeramy-vitals-received",
+          "display": "Previous WA GP reading 165/95 mmHg"
+        }
+      ]
+    }
+  ],
+  "note": [
+    {
+      "time": "2025-08-28T09:20:00+10:00",
+      "text": "Patient confirmed to have ongoing hypertension as documented by WA GP. Current BP 160/92 mmHg shows slight improvement from 165/95 mmHg but still elevated. Patient reports taking Amlodipine 10mg daily as prescribed. Considering additional medication or dosage adjustment."
+    }
+  ]
+}

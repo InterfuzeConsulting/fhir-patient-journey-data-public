@@ -1,0 +1,134 @@
+{
+  "resourceType": "Composition",
+  "id": "jeramy-patient-summary-return-qld",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/uv/ips/StructureDefinition/Composition-uv-ips"]
+  },
+  "identifier": {
+    "system": "http://qld-gp-surgery.com.au/patient-summary-id",
+    "value": "QLD-IPS-RETURN-20250828-001"
+  },
+  "status": "final",
+  "type": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "11490-0",
+        "display": "Physician Discharge summary"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "11503-0",
+          "display": "Medical records"
+        }
+      ]
+    }
+  ],
+  "subject": {
+    "reference": "Patient/jeramy-banks-qld",
+    "display": "Jeramy Ezra Banks"
+  },
+  "encounter": {
+    "reference": "Encounter/jeramy-appointment-qld",
+    "display": "Interstate consultation"
+  },
+  "date": "2025-08-28T09:45:00+10:00",
+  "author": [
+    {
+      "reference": "Practitioner/dr-chen-qld",
+      "display": "Dr. Michael Chen"
+    }
+  ],
+  "title": "Interstate Consultation Summary - Return to WA GP",
+  "confidentiality": "N",
+  "attester": [
+    {
+      "mode": "professional",
+      "time": "2025-08-28T09:45:00+10:00",
+      "party": {
+        "reference": "Practitioner/dr-chen-qld",
+        "display": "Dr. Michael Chen"
+      }
+    }
+  ],
+  "custodian": {
+    "reference": "Organization/qld-gp-surgery",
+    "display": "Brisbane Family Health Centre"
+  },
+  "section": [
+    {
+      "title": "Consultation Summary",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "29299-5",
+            "display": "Reason for visit Narrative"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>Interstate Consultation - 28 August 2025</h3><p><b>Patient:</b> Jeramy Ezra Banks, 73 years old</p><p><b>Presenting Complaint:</b> Feeling unwell during interstate holiday</p><p><b>Assessment:</b> Reviewed patient summary from Perth Family Medical Centre. Confirmed ongoing hypertension with elevated BP 160/92 mmHg (compared to 165/95 mmHg at WA GP).</p><p><b>Management:</b> Added Irbesartan 150mg daily to existing Amlodipine 10mg daily for improved blood pressure control.</p><p><b>Disposition:</b> Patient advised to continue both medications and follow up with you on return to WA.</p></div>"
+      }
+    },
+    {
+      "title": "Medications Added/Changed",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "10160-0",
+            "display": "History of Medication use Narrative"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>New Medication Added:</b></p><ul><li>Irbesartan 150mg once daily in the morning (in addition to existing Amlodipine 10mg daily)</li><li>30 tablets dispensed with 5 repeats</li><li>Patient advised to take with or after food</li></ul><p><b>Existing Medications:</b> Continue Amlodipine 10mg daily as prescribed</p></div>"
+      },
+      "entry": [
+        {
+          "reference": "MedicationRequest/jeramy-irbesartan-request-qld"
+        }
+      ]
+    },
+    {
+      "title": "Assessment and Plan",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "51847-2",
+            "display": "Evaluation + Plan note"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h4>Assessment:</h4><ul><li>Essential hypertension - ongoing, currently suboptimally controlled</li><li>Type 2 diabetes mellitus - stable based on history</li><li>Patient feeling unwell likely related to travel stress and elevated blood pressure</li></ul><h4>Plan:</h4><ul><li>Added Irbesartan 150mg daily to improve BP control</li><li>Continue existing Amlodipine 10mg daily</li><li>Blood pressure monitoring recommended</li><li>Follow up with local WA GP within 2 weeks of return</li><li>Consider further BP medication adjustment if readings remain >140/90 mmHg</li></ul></div>"
+      }
+    },
+    {
+      "title": "Follow-up Instructions",
+      "code": {
+        "coding": [
+          {
+            "system": "http://loinc.org",
+            "code": "69730-0",
+            "display": "Instructions"
+          }
+        ]
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>For WA GP Follow-up:</b></p><ul><li>Review blood pressure control with dual therapy (Amlodipine + Irbesartan)</li><li>Consider 24-hour ambulatory BP monitoring if office readings remain elevated</li><li>Monitor renal function (eGFR, creatinine) due to ACE inhibitor addition</li><li>Patient has sufficient medication supply for travel period</li><li>Emergency contact during travel: Margaret Banks +61 412 987 654</li></ul><p><b>Patient Education Provided:</b> Continue both medications as prescribed, monitor for any side effects, return to WA GP for follow-up</p></div>"
+      }
+    }
+  ]
+}

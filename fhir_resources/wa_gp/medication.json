@@ -1,0 +1,75 @@
+{
+  "resourceType": "Medication",
+  "id": "amlodipine-10mg-wa",
+  "meta": {
+    "profile": ["http://hl7.org/fhir/StructureDefinition/Medication"]
+  },
+  "identifier": [
+    {
+      "use": "official",
+      "system": "http://snomed.info/sct",
+      "value": "108537001"
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "108537001",
+        "display": "Amlodipine 10 mg oral tablet"
+      },
+      {
+        "system": "http://www.whocc.no/atc",
+        "code": "C08CA01",
+        "display": "amlodipine"
+      }
+    ],
+    "text": "Amlodipine 10mg tablet"
+  },
+  "status": "active",
+  "manufacturer": {
+    "display": "Generic Pharmaceuticals"
+  },
+  "form": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "385055001",
+        "display": "Tablet dose form"
+      }
+    ],
+    "text": "Tablet"
+  },
+  "ingredient": [
+    {
+      "itemCodeableConcept": {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "386864001",
+            "display": "Amlodipine"
+          }
+        ],
+        "text": "Amlodipine"
+      },
+      "strength": {
+        "numerator": {
+          "value": 10,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+        },
+        "denominator": {
+          "value": 1,
+          "unit": "tablet",
+          "system": "http://snomed.info/sct",
+          "code": "428673006"
+        }
+      }
+    }
+  ],
+  "batch": {
+    "lotNumber": "AML2025-08-001",
+    "expirationDate": "2027-08-01"
+  }
+}
